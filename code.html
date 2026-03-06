@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Pinterest Clone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light">
+
+<header class="header">
+  <div class="logo">Pinterest</div>
+
+  <input class="search" type="text" placeholder="Search images...">
+
+  <div class="nav">
+    <button id="darkModeBtn">🌙 Dark Mode</button>
+    <input type="file" id="uploadInput" accept="image/*">
+  </div>
+</header>
+
+<div class="pins" id="gallery"></div>
+
+<!-- Image Viewer -->
+<div id="viewer" class="viewer">
+  <span class="close" onclick="closeViewer()">✖</span>
+  <img id="viewImage">
+  <div class="controls">
+    <button onclick="prevImage()">⬅</button>
+    <a id="downloadBtn" download><button>Download</button></a>
+    <button onclick="nextImage()">➡</button>
+    <button id="likeBtn">❤️ Like</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
